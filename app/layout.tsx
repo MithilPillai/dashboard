@@ -1,20 +1,15 @@
+import type { Metadata } from "next";
 import "./globals.css";
 
-export const metadata = {
-  title: "AI Dashboard",
-  description: "ManageEngine AI Analytics Dashboard",
+export const metadata: Metadata = {
+  title: "ServiceDesk Analytics",
+  description: "AI-powered ITSM Analytics Dashboard",
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
